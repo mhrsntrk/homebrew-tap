@@ -24,37 +24,37 @@
 class Landline < Formula
   desc "Terminal on your iPhone, over your own tailnet"
   homepage "https://github.com/mhrsntrk/landline"
-  version "0.5.0"
+  version "0.6.0"
   license "MIT"
 
   bottle do
-    root_url "https://github.com/mhrsntrk/landline/releases/download/v0.5.0"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia: "8e41e755e3110f9d138add3e27d3a93a797ca76963a4e0852a6d69caa6394bfe"
-    sha256 cellar: :any_skip_relocation, sequoia:       "f524f43b947331fa10a5e7dc3d5b2ff05f0ac3971edebc4b19110d4e07a46819"
+    root_url "https://github.com/mhrsntrk/landline/releases/download/v0.6.0"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia: "b8a3f7ed5b2266b9c6b9a48161fe471efe66d1707b9ce943a766f36095d15c2b"
+    sha256 cellar: :any_skip_relocation, sequoia:       "020d85386650026d6e25eb95b4d7a0296f089e7f46f0d20b90284636248513a8"
   end
 
 
   on_macos do
     on_arm do
-      url "https://github.com/mhrsntrk/landline/releases/download/v0.5.0/landlined-aarch64-apple-darwin"
-      sha256 "8fbc1950658803766cc3b2724df735c3dbaecdf36c6aa1da5bef3b25caaeec19"
+      url "https://github.com/mhrsntrk/landline/releases/download/v0.6.0/landlined-aarch64-apple-darwin"
+      sha256 "ddec44ee14156111d7b5ac80e9144bdaaa1a12511519d1ca249ce528e384e20c"
     end
 
     on_intel do
-      url "https://github.com/mhrsntrk/landline/releases/download/v0.5.0/landlined-x86_64-apple-darwin"
-      sha256 "5028c9c7ec7eb10badd02c78bafa496579376388dc69f7e8b690952de9721750"
+      url "https://github.com/mhrsntrk/landline/releases/download/v0.6.0/landlined-x86_64-apple-darwin"
+      sha256 "09551615a4dac8c70ceed8405cd4ecbbe00bb407fe0b74a07d7a97f200af487e"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/mhrsntrk/landline/releases/download/v0.5.0/landlined-aarch64-unknown-linux-gnu"
-      sha256 "8c199e799f4bf2c0711652fa7971c14e849f45cc6e5c4e02d88b2a25cdaa1ee8"
+      url "https://github.com/mhrsntrk/landline/releases/download/v0.6.0/landlined-aarch64-unknown-linux-gnu"
+      sha256 "1c5fbd8f26a1b9823694373815db7d665ce2fa47932a3116dc7c027d8826965d"
     end
 
     on_intel do
-      url "https://github.com/mhrsntrk/landline/releases/download/v0.5.0/landlined-x86_64-unknown-linux-gnu"
-      sha256 "078fe56df4d6276f387431eba8209d35b1673c0c1ba0de98a1aed41209f788a4"
+      url "https://github.com/mhrsntrk/landline/releases/download/v0.6.0/landlined-x86_64-unknown-linux-gnu"
+      sha256 "4394af73defa2ce50000872908e864559ccd47a6c892e00f02a731eb5eaf9ff0"
     end
   end
 
@@ -74,9 +74,9 @@ class Landline < Formula
 
         landlined install
 
-      Then add this machine's ts.net hostname in the iOS app.
+      Then get the address to type into the iOS app, or what to fix first:
 
-      Check it with `landlined doctor`, which reports the URL to enter.
+        landlined doctor
     EOS
   end
 
